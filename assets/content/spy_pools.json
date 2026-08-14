@@ -1,0 +1,75 @@
+{
+  "pools": [
+    {
+      "id": "locations",
+      "name": { "tr": "Mekanlar", "en": "Locations" },
+      "games": ["spy", "bomb"],
+      "items": [
+        { "tr": "Havalimanı", "en": "Airport" },
+        { "tr": "Plaj", "en": "Beach" },
+        { "tr": "Hastane", "en": "Hospital" },
+        { "tr": "Okul", "en": "School" },
+        { "tr": "Sinema", "en": "Cinema" },
+        { "tr": "Uzay İstasyonu", "en": "Space Station" },
+        { "tr": "Korsan Gemisi", "en": "Pirate Ship" },
+        { "tr": "Kumarhane", "en": "Casino" },
+        { "tr": "Süpermarket", "en": "Supermarket" },
+        { "tr": "Düğün Salonu", "en": "Wedding Hall" },
+        { "tr": "Hayvanat Bahçesi", "en": "Zoo" },
+        { "tr": "Spor Salonu", "en": "Gym" },
+        { "tr": "Polis Karakolu", "en": "Police Station" },
+        { "tr": "Denizaltı", "en": "Submarine" },
+        { "tr": "Lunapark", "en": "Amusement Park" },
+        { "tr": "Kütüphane", "en": "Library" },
+        { "tr": "Restoran", "en": "Restaurant" },
+        { "tr": "Otel", "en": "Hotel" },
+        { "tr": "Banka", "en": "Bank" },
+        { "tr": "Tiyatro", "en": "Theater" }
+      ]
+    },
+    {
+      "id": "foods",
+      "name": { "tr": "Yemekler", "en": "Foods" },
+      "games": ["spy", "bomb"],
+      "items": [
+        { "tr": "Pizza", "en": "Pizza" },
+        { "tr": "Mantı", "en": "Dumplings" },
+        { "tr": "Sushi", "en": "Sushi" },
+        { "tr": "Hamburger", "en": "Hamburger" },
+        { "tr": "Lahmacun", "en": "Flatbread" },
+        { "tr": "Makarna", "en": "Pasta" },
+        { "tr": "Kebap", "en": "Kebab" },
+        { "tr": "Salata", "en": "Salad" },
+        { "tr": "Çorba", "en": "Soup" },
+        { "tr": "Baklava", "en": "Baklava" },
+        { "tr": "Dondurma", "en": "Ice Cream" },
+        { "tr": "Omlet", "en": "Omelette" },
+        { "tr": "Köfte", "en": "Meatballs" },
+        { "tr": "Taco", "en": "Taco" },
+        { "tr": "Pilav", "en": "Rice" }
+      ]
+    },
+    {
+      "id": "professions",
+      "name": { "tr": "Meslekler", "en": "Professions" },
+      "games": ["spy", "bomb"],
+      "items": [
+        { "tr": "Doktor", "en": "Doctor" },
+        { "tr": "Öğretmen", "en": "Teacher" },
+        { "tr": "Pilot", "en": "Pilot" },
+        { "tr": "Aşçı", "en": "Chef" },
+        { "tr": "Avukat", "en": "Lawyer" },
+        { "tr": "İtfaiyeci", "en": "Firefighter" },
+        { "tr": "Kuaför", "en": "Hairdresser" },
+        { "tr": "Mühendis", "en": "Engineer" },
+        { "tr": "Fotoğrafçı", "en": "Photographer" },
+        { "tr": "Veteriner", "en": "Veterinarian" },
+        { "tr": "Astronot", "en": "Astronaut" },
+        { "tr": "Çiftçi", "en": "Farmer" },
+        { "tr": "Dalgıç", "en": "Diver" },
+        { "tr": "Hakem", "en": "Referee" },
+        { "tr": "Müzisyen", "en": "Musician" }
+      ]
+    }
+  ]
+}
